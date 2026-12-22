@@ -1,6 +1,6 @@
 {
  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
- "count": 724,
+ "count": 723,
  "entries": [
   {
    "entry_id": "p000006",
@@ -11551,28 +11551,6 @@
    "alt_bn": "",
    "width": "400",
    "height": "300"
-  },
-  {
-   "entry_id": "p000771",
-   "wp_id": "1307",
-   "type": "places",
-   "slug": "upside-down-dhaka",
-   "district": "Dhaka",
-   "division": "Dhaka",
-   "image_no": 2,
-   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
-   "path_large": "places/dhaka/upside-down-dhaka/02-1200.webp",
-   "path_thumb": "places/dhaka/upside-down-dhaka/02-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/upside-down-dhaka/02-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/upside-down-dhaka/02-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Berlin_Bear_-_Brown%2C_Upside-down.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "CC BY-SA 4.0",
-   "credit": "Andrew Gnias",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Berlin_Bear_-_Brown,_Upside-down.jpg",
-   "alt_bn": "আপসাইড ডাউন",
-   "width": "717",
-   "height": "960"
   },
   {
    "entry_id": "p000774",
